@@ -1,0 +1,9 @@
+density,predictor,episodes,success,crash_rate,mean_speed,jerk_rms,lane_changes,predict_ms
+dense,constant_velocity,50,0.84,0.16,26.068,14.282,6.26,1.764
+dense,no_prediction,50,0.62,0.38,21.614,29.296,1.4,1.688
+dense,oracle,50,0.78,0.22,26.372,14.543,6.0,166.805
+dense,world_model,50,1.0,0.0,24.408,20.752,7.82,10.746
+normal,constant_velocity,50,0.96,0.04,28.907,8.812,4.66,1.46
+normal,no_prediction,50,0.38,0.62,25.019,26.155,1.18,1.413
+normal,oracle,50,0.92,0.08,28.848,9.0,4.44,186.128
+normal,world_model,50,1.0,0.0,28.169,13.943,8.18,9.355
